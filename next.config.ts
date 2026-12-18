@@ -2,13 +2,14 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: "standalone",
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
+  webpack: (config, { isServer }) => {
+    // Process CSS files with @tailwindcss/webpack for standalone builds
+    config.module.rules.push({
+      test: /\.css$/,
+      use: ["@tailwindcss/webpack"],
+    });
+
+    return config;
   },
 };
 
