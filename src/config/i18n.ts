@@ -358,26 +358,86 @@ export const dictionaries = {
         ],
       },
       about: {
+        badge: "By iDesign Shopping",
         title: "About iDesignOne",
-        subtitle: "Built by iDesign Shopping to bring clarity to modern commerce.",
-        storyTitle: "Our Mission",
-        story:
-          "Businesses deserve software that connects every department without complexity. iDesignOne was created by iDesign Shopping to replace fragmented tools with a single, cohesive platform covering point of sale, inventory, purchasing, CRM, and accounting.",
-        valuesTitle: "Core Principles",
+        subtitle:
+          "A unified ERP and POS platform built by iDesign Shopping to bring clarity, control, and speed to modern commerce.",
+        primaryCta: "Book a Demo",
+        secondaryCta: "Contact Us",
+        whoTitle: "Who We Are",
+        whoEyebrow: "About the Platform",
+        whoLead:
+          "iDesignOne is an all-in-one ERP and Point of Sale platform created by iDesign Shopping.",
+        whoBody:
+          "Businesses deserve software that connects every department without complexity. Instead of juggling disconnected tools for sales, stock, purchasing, customer records, and accounting, iDesignOne brings daily operations into one cohesive workspace tailored for single-store retailers and multi-branch organizations.",
+        whoHighlights: [
+          "Unified POS, inventory, purchasing, CRM, and accounting",
+          "Designed for retail stores, wholesalers, and service businesses",
+          "Built with full English and Arabic (RTL) support",
+        ],
+        missionTitle: "Our Mission",
+        mission:
+          "To replace fragmented business software with a single, dependable ERP and POS platform that empowers teams to operate clearly, accurately, and efficiently every day.",
+        visionTitle: "Our Vision",
+        vision:
+          "To become the trusted operational backbone for growing businesses that want enterprise-grade visibility and control without unnecessary complexity.",
+        valuesEyebrow: "What Guides Us",
+        valuesTitle: "Our Core Values",
+        valuesSubtitle:
+          "Six principles that shape how we design, engineer, and support iDesignOne.",
         values: [
           {
             title: "Operational Clarity",
-            desc: "Design interfaces that help teams act quickly with accurate, real-time data.",
+            desc: "Design interfaces that help teams act quickly with accurate, real-time visibility across every workflow.",
           },
           {
             title: "Modular Flexibility",
-            desc: "Adapt to single-store retailers and multi-branch enterprises alike.",
+            desc: "Support single-store retailers and multi-branch enterprises with plans and modules that fit real needs.",
           },
           {
             title: "Dependable Engineering",
-            desc: "Prioritize stability, clean architecture, and long-term maintainability.",
+            desc: "Prioritize stability, clean architecture, and long-term maintainability in every release.",
+          },
+          {
+            title: "Everyday Simplicity",
+            desc: "Keep powerful ERP and POS capabilities intuitive so teams can adopt the platform with confidence.",
+          },
+          {
+            title: "Structured Control",
+            desc: "Protect business operations with clear roles, permissions, and traceable workflows across departments.",
+          },
+          {
+            title: "Connected Growth",
+            desc: "Link sales, inventory, suppliers, and finance together so businesses can scale on a unified foundation.",
           },
         ],
+        whyEyebrow: "Why iDesignOne",
+        whyTitle: "One Platform for Every Core Workflow",
+        whySubtitle:
+          "Built around the practical realities of running stores, warehouses, and finance teams together.",
+        whyItems: [
+          {
+            title: "Unified ERP & POS",
+            desc: "Point of sale, invoicing, quotations, purchasing, inventory, and accounting work seamlessly in one system.",
+          },
+          {
+            title: "Multi-Branch Ready",
+            desc: "Manage products, stock transfers, users, and branch-level reports from a centralized workspace.",
+          },
+          {
+            title: "Role-Based Access",
+            desc: "Assign clear permissions by role so cashiers, managers, and accountants see exactly what they need.",
+          },
+          {
+            title: "Bilingual EN / AR RTL",
+            desc: "Operate smoothly in English and Arabic with native right-to-left layout support across the platform.",
+          },
+        ],
+        ctaTitle: "Ready to See iDesignOne in Action?",
+        ctaSubtitle:
+          "Schedule a tailored walkthrough with our team or reach out with questions about how iDesignOne fits your business.",
+        ctaDemo: "Book a Demo",
+        ctaContact: "Contact Sales",
       },
       demo: {
         title: "Book a Demo",
@@ -835,26 +895,86 @@ export const dictionaries = {
         ],
       },
       about: {
+        badge: "من تطوير iDesign Shopping",
         title: "عن iDesignOne",
-        subtitle: "من تطوير iDesign Shopping لمنح التجارة الحديثة وضوحاً أكبر.",
-        storyTitle: "رسالتنا",
-        story:
-          "تستحق الشركات برمجيات تربط كل قسم دون تعقيد. أُنشئت منصة iDesignOne من قِبل iDesign Shopping لاستبدال الأدوات المتفرقة بمنصة واحدة متماسكة تغطي نقاط البيع والمخزون والمشتريات وCRM والمحاسبة.",
-        valuesTitle: "مبادئنا الأساسية",
+        subtitle:
+          "منصة ERP ونقاط بيع موحدة من تطوير iDesign Shopping لمنح التجارة الحديثة وضوحاً وتحكماً وسرعة أكبر.",
+        primaryCta: "احجز عرضاً توضيحياً",
+        secondaryCta: "تواصل معنا",
+        whoTitle: "من نحن",
+        whoEyebrow: "عن المنصة",
+        whoLead:
+          "iDesignOne هي منصة متكاملة لإدارة موارد المؤسسات (ERP) ونقاط البيع (POS) من تطوير iDesign Shopping.",
+        whoBody:
+          "تستحق الشركات برمجيات تربط كل قسم دون تعقيد. بدلاً من التنقل بين أدوات منفصلة للمبيعات والمخزون والمشتريات وسجلات العملاء والمحاسبة، تجمع iDesignOne العمليات اليومية في مساحة عمل واحدة متماسكة تناسب متاجر التجزئة الفردية والمؤسسات متعددة الفروع.",
+        whoHighlights: [
+          "نقاط بيع ومخزون ومشتريات وCRM ومحاسبة في منصة واحدة",
+          "مصممة لمتاجر التجزئة وتجارة الجملة وشركات الخدمات",
+          "دعم كامل للغتين العربية (RTL) والإنجليزية",
+        ],
+        missionTitle: "رسالتنا",
+        mission:
+          "استبدال البرمجيات المتفرقة بمنصة ERP ونقاط بيع واحدة وموثوقة تمكّن الفرق من العمل بوضوح ودقة وكفاءة كل يوم.",
+        visionTitle: "رؤيتنا",
+        vision:
+          "أن نكون الركيزة التشغيلية الموثوقة للشركات النامية التي تسعى إلى رؤية وتحكم بمستوى المؤسسات دون تعقيد غير ضروري.",
+        valuesEyebrow: "ما يوجّهنا",
+        valuesTitle: "قيمنا الأساسية",
+        valuesSubtitle:
+          "ستة مبادئ تشكّل طريقة تصميم وهندسة ودعم منصة iDesignOne.",
         values: [
           {
             title: "وضوح تشغيلي",
-            desc: "تصميم واجهات تساعد الفرق على العمل بسرعة ببيانات دقيقة ومباشرة.",
+            desc: "تصميم واجهات تساعد الفرق على اتخاذ القرار بسرعة مع رؤية دقيقة ومباشرة عبر كل سير عمل.",
           },
           {
             title: "مرونة معيارية",
-            desc: "مناسبة لمتاجر التجزئة الفردية والمؤسسات متعددة الفروع على حد سواء.",
+            desc: "دعم متاجر التجزئة الفردية والمؤسسات متعددة الفروع بخطط ووحدات تناسب الاحتياجات الفعلية.",
           },
           {
             title: "هندسة موثوقة",
-            desc: "التركيز على الاستقرار والبنية النظيفة وسهولة الصيانة على المدى الطويل.",
+            desc: "التركيز على الاستقرار والبنية النظيفة وسهولة الصيانة على المدى الطويل في كل إصدار.",
+          },
+          {
+            title: "بساطة يومية",
+            desc: "تقديم قدرات ERP ونقاط بيع قوية بأسلوب بديهي يسهّل على الفرق اعتماد المنصة بثقة.",
+          },
+          {
+            title: "تحكم منظم",
+            desc: "حماية العمليات التجارية من خلال أدوار وصلاحيات واضحة وإجراءات قابلة للتتبع بين الأقسام.",
+          },
+          {
+            title: "نمو مترابط",
+            desc: "ربط المبيعات والمخزون والموردين والمالية معاً لتتمكن الشركات من التوسع على أساس موحد.",
           },
         ],
+        whyEyebrow: "لماذا iDesignOne",
+        whyTitle: "منصة واحدة لكل سير عمل أساسي",
+        whySubtitle:
+          "مبنية حول المتطلبات العملية لإدارة المتاجر والمستودعات وفرق المالية معاً.",
+        whyItems: [
+          {
+            title: "نظام ERP وPOS موحد",
+            desc: "تعمل نقاط البيع والفواتير وعروض الأسعار والمشتريات والمخزون والمحاسبة بسلاسة في نظام واحد.",
+          },
+          {
+            title: "جاهزية متعددة الفروع",
+            desc: "أدر المنتجات وتحويلات المخزون والمستخدمين وتقارير الفروع من مساحة عمل مركزية.",
+          },
+          {
+            title: "صلاحيات مبنية على الأدوار",
+            desc: "امنح صلاحيات واضحة حسب الدور ليصل أمناء الصندوق والمديرون والمحاسبون إلى ما يحتاجونه فقط.",
+          },
+          {
+            title: "ثنائية اللغة عربي / إنجليزي",
+            desc: "اعمل بسلاسة باللغتين العربية والإنجليزية مع دعم أصيل لاتجاه العرض من اليمين إلى اليسار.",
+          },
+        ],
+        ctaTitle: "هل أنت مستعد لمشاهدة iDesignOne عملياً؟",
+        ctaSubtitle:
+          "احجز عرضاً مخصصاً مع فريقنا أو تواصل معنا للإجابة عن استفساراتك حول ملاءمة المنصة لأعمالك.",
+        ctaDemo: "احجز عرضاً توضيحياً",
+        ctaContact: "تواصل مع المبيعات",
       },
       demo: {
         title: "احجز عرضاً توضيحياً",
