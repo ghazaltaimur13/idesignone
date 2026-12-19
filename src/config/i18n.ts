@@ -471,29 +471,84 @@ export const dictionaries = {
         },
       },
       support: {
-        title: "Support Center",
+        badge: "Help Center",
+        title: "How Can We Help You?",
         subtitle:
-          "Resources and direct assistance for iDesignOne customers and teams.",
+          "Find quick answers, access your iDesignOne workspace, or reach our team for onboarding, technical, and billing assistance.",
+        searchPlaceholder: "Search FAQs (e.g., login, branches, billing, Arabic)...",
+        clearSearch: "Clear",
+        noResultsTitle: "No matching questions found",
+        noResultsDesc:
+          "Try a different keyword or reach out directly at support@idesignone.com.",
+        cardsEyebrow: "Support Channels",
+        cardsTitle: "Get to the Right Place Quickly",
         cards: [
           {
-            title: "Customer Portal Login",
-            desc: "Access your live POS and back-office workspace at pos.idesignone.com.",
+            title: "Customer Login",
+            desc: "Access your live POS and back-office ERP workspace at pos.idesignone.com.",
             action: "Go to Login",
             href: "https://pos.idesignone.com/",
           },
           {
-            title: "Technical Assistance",
-            desc: "Reach our support team for onboarding, configuration, or troubleshooting.",
-            action: "Contact Support",
-            href: "/contact",
+            title: "Technical Support",
+            desc: "Email support@idesignone.com for configuration, access, or troubleshooting help.",
+            action: "Email Support",
+            href: "mailto:support@idesignone.com",
           },
           {
             title: "Guided Onboarding",
-            desc: "Schedule a training or walkthrough session for your branch staff.",
+            desc: "Schedule a tailored walkthrough or training session for your store and branch teams.",
             action: "Book a Session",
             href: "/book-a-demo",
           },
+          {
+            title: "Billing & Plans",
+            desc: "Review plan features, user and branch limits, or ask about subscription changes.",
+            action: "View Plans",
+            href: "/pricing",
+          },
         ],
+        faqEyebrow: "Frequently Asked Questions",
+        faqTitle: "Common Questions & Answers",
+        faqSubtitle:
+          "Quick guidance on accessing and using iDesignOne across your business.",
+        faqs: [
+          {
+            question: "How do I log in to my iDesignOne workspace?",
+            answer:
+              "Visit pos.idesignone.com and sign in using your registered account email and password. If you cannot access your account, email support@idesignone.com for assistance.",
+          },
+          {
+            question: "Does iDesignOne support English and Arabic (RTL)?",
+            answer:
+              "Yes. iDesignOne supports both English and Arabic with native right-to-left (RTL) layout across the platform so teams can work in their preferred language.",
+          },
+          {
+            question: "How do I add users or manage branch permissions?",
+            answer:
+              "Administrators can invite team members and assign roles and permissions under Users & Invitations and Roles & Permissions inside the back-office workspace. Available limits depend on your selected plan.",
+          },
+          {
+            question: "Can I manage multiple branches from one account?",
+            answer:
+              "Yes. Multi-branch support lets you organize branches, manage stock transfers, and view branch-level reports from a single centralized dashboard according to your plan.",
+          },
+          {
+            question: "How can I request onboarding or staff training?",
+            answer:
+              "Use the Book a Demo page to request a guided walkthrough or training session tailored to your workflows, or email support@idesignone.com to coordinate with our team.",
+          },
+          {
+            question: "Where can I review pricing, plan limits, or billing questions?",
+            answer:
+              "Visit the Pricing page to compare Basic, Business, and Pro plans side by side. For billing inquiries or plan adjustments, contact us via support@idesignone.com or the Contact page.",
+          },
+        ],
+        ctaTitle: "Still Need Help?",
+        ctaSubtitle:
+          "Send us an email at support@idesignone.com or use our contact form and our team will get back to you.",
+        ctaEmail: "Email support@idesignone.com",
+        ctaContact: "Contact Us",
       },
       privacy: {
         title: "Privacy Policy",
@@ -1008,28 +1063,83 @@ export const dictionaries = {
         },
       },
       support: {
-        title: "مركز الدعم",
-        subtitle: "موارد ومساعدة مباشرة لعملاء وفرق iDesignOne.",
+        badge: "مركز المساعدة",
+        title: "كيف يمكننا مساعدتك؟",
+        subtitle:
+          "ابحث عن إجابات سريعة، أو ادخل إلى مساحة عمل iDesignOne، أو تواصل مع فريقنا للمساعدة الفنية والتدريب والفوترة.",
+        searchPlaceholder: "ابحث في الأسئلة الشائعة (مثل: تسجيل الدخول، الفروع، الفوترة)...",
+        clearSearch: "مسح",
+        noResultsTitle: "لم يتم العثور على أسئلة مطابقة",
+        noResultsDesc:
+          "جرّب كلمة بحث أخرى أو تواصل معنا مباشرة عبر support@idesignone.com.",
+        cardsEyebrow: "قنوات الدعم",
+        cardsTitle: "انتقل إلى المكان المناسب بسرعة",
         cards: [
           {
-            title: "بوابة تسجيل الدخول",
-            desc: "ادخل إلى مساحة عمل نقاط البيع والمكتب الخلفي عبر pos.idesignone.com.",
+            title: "تسجيل دخول العملاء",
+            desc: "ادخل إلى مساحة عمل نقاط البيع ونظام ERP عبر pos.idesignone.com.",
             action: "الانتقال لتسجيل الدخول",
             href: "https://pos.idesignone.com/",
           },
           {
             title: "الدعم الفني",
-            desc: "تواصل مع فريق الدعم للإعداد أو التهيئة أو حل المشكلات.",
-            action: "تواصل مع الدعم",
-            href: "/contact",
+            desc: "راسل support@idesignone.com للمساعدة في الإعداد أو الوصول أو حل المشكلات.",
+            action: "مراسلة الدعم",
+            href: "mailto:support@idesignone.com",
           },
           {
             title: "التدريب والإعداد",
-            desc: "احجز جلسة تدريبية أو تعريفية لفريق العمل في فروعك.",
+            desc: "احجز جلسة تعريفية أو تدريبية مخصصة لفرق المتاجر والفروع.",
             action: "احجز جلسة",
             href: "/book-a-demo",
           },
+          {
+            title: "الفوترة والخطط",
+            desc: "استعرض مزايا الخطط وحدود المستخدمين والفروع أو استفسر عن تعديل الاشتراك.",
+            action: "عرض الخطط",
+            href: "/pricing",
+          },
         ],
+        faqEyebrow: "الأسئلة الشائعة",
+        faqTitle: "الأسئلة والأجوبة المتكررة",
+        faqSubtitle: "إرشادات سريعة للوصول إلى منصة iDesignOne واستخدامها.",
+        faqs: [
+          {
+            question: "كيف أسجّل الدخول إلى مساحة عمل iDesignOne؟",
+            answer:
+              "انتقل إلى pos.idesignone.com وسجّل الدخول باستخدام البريد الإلكتروني وكلمة المرور المسجّلة. إذا واجهت مشكلة في الوصول إلى حسابك، راسل support@idesignone.com.",
+          },
+          {
+            question: "هل تدعم منصة iDesignOne اللغتين العربية والإنجليزية؟",
+            answer:
+              "نعم، تدعم منصة iDesignOne اللغتين العربية والإنجليزية مع دعم أصيل لاتجاه العرض من اليمين إلى اليسار (RTL) عبر المنصة.",
+          },
+          {
+            question: "كيف أضيف مستخدمين أو أدير صلاحيات الفروع؟",
+            answer:
+              "يمكن للمسؤولين دعوة أعضاء الفريق وتعيين الأدوار والصلاحيات من أقسام المستخدمين والدعوات والأدوار والصلاحيات داخل لوحة التحكم وفق حدود الخطة المختارة.",
+          },
+          {
+            question: "هل يمكنني إدارة عدة فروع من حساب واحد؟",
+            answer:
+              "نعم، يتيح لك دعم الفروع المتعددة تنظيم الفروع وإدارة تحويلات المخزون واستعراض تقارير كل فرع من لوحة تحكم مركزية واحدة حسب خطتك.",
+          },
+          {
+            question: "كيف أطلب جلسة إعداد أو تدريب للفريق؟",
+            answer:
+              "استخدم صفحة احجز عرضاً توضيحياً لطلب جلسة تدريبية أو تعريفية مخصصة، أو راسل support@idesignone.com للتنسيق مع فريقنا.",
+          },
+          {
+            question: "أين يمكنني مراجعة الأسعار أو حدود الخطط أو استفسارات الفوترة؟",
+            answer:
+              "انتقل إلى صفحة الأسعار لمقارنة خطط Basic وBusiness وPro. ولاستفسارات الفوترة أو تعديل الخطة، تواصل معنا عبر support@idesignone.com أو صفحة التواصل.",
+          },
+        ],
+        ctaTitle: "هل ما زلت بحاجة إلى مساعدة؟",
+        ctaSubtitle:
+          "راسلنا عبر support@idesignone.com أو استخدم نموذج التواصل وسيتواصل معك فريقنا.",
+        ctaEmail: "مراسلة support@idesignone.com",
+        ctaContact: "تواصل معنا",
       },
       privacy: {
         title: "سياسة الخصوصية",
