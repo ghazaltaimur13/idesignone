@@ -377,10 +377,10 @@ export const dictionaries = {
         ],
         missionTitle: "Our Mission",
         mission:
-          "To replace fragmented business software with a single, dependable ERP and POS platform that empowers teams to operate clearly, accurately, and efficiently every day.",
+          "Empower businesses with intelligent, reliable and affordable technology that simplifies operations and improves productivity through one integrated platform.",
         visionTitle: "Our Vision",
         vision:
-          "To become the trusted operational backbone for growing businesses that want enterprise-grade visibility and control without unnecessary complexity.",
+          "Become a trusted global business software provider, enabling businesses to embrace digital transformation and achieve sustainable growth.",
         valuesEyebrow: "What Guides Us",
         valuesTitle: "Our Core Values",
         valuesSubtitle:
@@ -914,10 +914,10 @@ export const dictionaries = {
         ],
         missionTitle: "رسالتنا",
         mission:
-          "استبدال البرمجيات المتفرقة بمنصة ERP ونقاط بيع واحدة وموثوقة تمكّن الفرق من العمل بوضوح ودقة وكفاءة كل يوم.",
+          "تمكين الشركات من خلال تقنية ذكية وموثوقة ومناسبة التكلفة تبسّط العمليات وتحسّن الإنتاجية عبر منصة واحدة متكاملة.",
         visionTitle: "رؤيتنا",
         vision:
-          "أن نكون الركيزة التشغيلية الموثوقة للشركات النامية التي تسعى إلى رؤية وتحكم بمستوى المؤسسات دون تعقيد غير ضروري.",
+          "أن نصبح مزوّداً عالمياً موثوقاً لبرمجيات الأعمال، نمكّن الشركات من تبنّي التحول الرقمي وتحقيق نمو مستدام.",
         valuesEyebrow: "ما يوجّهنا",
         valuesTitle: "قيمنا الأساسية",
         valuesSubtitle:

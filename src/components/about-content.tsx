@@ -167,29 +167,37 @@ export function AboutContent() {
       </section>
 
       {/* Mission & Vision */}
-      <section className="border-y border-border bg-muted/30 py-16 sm:py-20">
+      <section className="border-y border-border bg-muted/40 py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-6 md:grid-cols-2 lg:gap-8">
-            <div className="rounded-2xl border border-border bg-card p-8 shadow-sm transition-shadow hover:shadow-md">
-              <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
-                <Target className="h-6 w-6" aria-hidden="true" />
+            <div className="relative overflow-hidden rounded-3xl border border-primary/20 bg-card p-8 shadow-md transition-all hover:border-primary/40 hover:shadow-lg sm:p-10">
+              <div
+                className="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#060d1f] via-[#1d4ed8] to-[#06b6d4]"
+                aria-hidden="true"
+              />
+              <div className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-primary/10 text-primary">
+                <Target className="h-7 w-7" aria-hidden="true" />
               </div>
-              <h2 className="mt-5 text-2xl font-bold tracking-tight text-foreground">
+              <h2 className="mt-6 text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
                 {about.missionTitle}
               </h2>
-              <p className="mt-3 text-base leading-relaxed text-muted-foreground">
+              <p className="mt-4 text-base leading-relaxed text-muted-foreground sm:text-lg">
                 {about.mission}
               </p>
             </div>
 
-            <div className="rounded-2xl border border-border bg-card p-8 shadow-sm transition-shadow hover:shadow-md">
-              <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-accent/15 text-primary dark:text-accent">
-                <Compass className="h-6 w-6" aria-hidden="true" />
+            <div className="relative overflow-hidden rounded-3xl border border-accent/30 bg-card p-8 shadow-md transition-all hover:border-accent/50 hover:shadow-lg sm:p-10">
+              <div
+                className="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#06b6d4] via-[#1d4ed8] to-[#060d1f]"
+                aria-hidden="true"
+              />
+              <div className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-accent/15 text-primary dark:text-accent">
+                <Compass className="h-7 w-7" aria-hidden="true" />
               </div>
-              <h2 className="mt-5 text-2xl font-bold tracking-tight text-foreground">
+              <h2 className="mt-6 text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
                 {about.visionTitle}
               </h2>
-              <p className="mt-3 text-base leading-relaxed text-muted-foreground">
+              <p className="mt-4 text-base leading-relaxed text-muted-foreground sm:text-lg">
                 {about.vision}
               </p>
             </div>
