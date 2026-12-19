@@ -450,6 +450,9 @@ export const dictionaries = {
           branches: "Number of Branches",
           notes: "What modules are you most interested in?",
           submit: "Request Demo",
+          submitting: "Submitting...",
+          errorFallback: "Could not submit your request. Please try again.",
+          rateLimited: "Too many requests. Please wait a bit and try again.",
           successTitle: "Demo Request Received",
           successDesc:
             "Thank you for your interest in iDesignOne. Our team will reach out shortly to schedule your session.",
@@ -465,6 +468,9 @@ export const dictionaries = {
           subject: "Subject",
           message: "Message",
           submit: "Send Message",
+          submitting: "Sending...",
+          errorFallback: "Could not send your message. Please try again.",
+          rateLimited: "Too many requests. Please wait a bit and try again.",
           successTitle: "Message Sent",
           successDesc:
             "Thank you for contacting iDesignOne. A representative will respond to your inquiry.",
@@ -1042,6 +1048,9 @@ export const dictionaries = {
           branches: "عدد الفروع",
           notes: "ما الوحدات التي تهمك أكثر؟",
           submit: "اطلب العرض التوضيحي",
+          submitting: "جارٍ الإرسال...",
+          errorFallback: "تعذر إرسال طلبك. يرجى المحاولة مرة أخرى.",
+          rateLimited: "تم إرسال طلبات كثيرة. يرجى الانتظار قليلاً ثم المحاولة مرة أخرى.",
           successTitle: "تم استلام طلبك",
           successDesc:
             "شكراً لاهتمامك بمنصة iDesignOne. سيتواصل معك فريقنا قريباً لتحديد الموعد.",
@@ -1057,6 +1066,9 @@ export const dictionaries = {
           subject: "الموضوع",
           message: "الرسالة",
           submit: "إرسال الرسالة",
+          submitting: "جارٍ الإرسال...",
+          errorFallback: "تعذر إرسال رسالتك. يرجى المحاولة مرة أخرى.",
+          rateLimited: "تم إرسال طلبات كثيرة. يرجى الانتظار قليلاً ثم المحاولة مرة أخرى.",
           successTitle: "تم إرسال الرسالة",
           successDesc:
             "شكراً لتواصلك مع iDesignOne. سيرد عليك أحد ممثلينا قريباً.",
