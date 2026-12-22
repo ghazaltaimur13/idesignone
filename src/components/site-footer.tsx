@@ -105,7 +105,7 @@ export function SiteFooter() {
           <p>
             © {year} {siteConfig.name} · {t.brand.by}. {t.footer.rights}
           </p>
-          <p>{siteConfig.supportEmail}</p>
+          <a href={`mailto:${siteConfig.supportEmail}`}>{siteConfig.supportEmail}</a>
         </div>
       </div>
     </footer>

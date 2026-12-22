@@ -1,3 +1,4 @@
+import { WebMCP } from "@/components/webmcp";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, IBM_Plex_Sans_Arabic } from "next/font/google";
 import "./globals.css";
@@ -52,7 +53,7 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} ${arabicFont.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
-        <Providers>
+        <WebMCP /><Providers>
           <SiteHeader />
           <main className="flex-1">{children}</main>
           <SiteFooter />

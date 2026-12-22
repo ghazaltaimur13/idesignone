@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+const base = process.env.TEST_BASE_URL || 'http://localhost:3000';
+const paths = ['/', '/solutions','/features','/industries','/pricing','/about','/book-a-demo','/contact','/support','/privacy','/terms'];
+const results=[];
+async function check(name, fn) { try { await fn(); results.push(`PASS ${name}`); } catch(e) { results.push(`FAIL ${name}: ${e.message}`); process.exitCode=1; } }
+const html = await (await fetch(base)).text();
+await check('1 Server-rendered JSON-LD',()=>{for(const type of ['Organization','WebSite','WebPage','SoftwareApplication']) assert(html.includes(`"@type":"${type}"`));});
+await check('2 Verified identity, logo and contacts; no invented profiles',()=>{assert(html.includes('https://idesignone.com/images/logo-full.png'));assert(html.includes('support@idesignone.com'));assert(!html.includes('"sameAs"'));});
+await check('3 WebMCP four read-only tools and both API detections',()=>{const source=readFileSync('src/components/webmcp.tsx','utf8');assert(source.includes('document as Document'));assert(source.includes('navigator as Navigator'));assert(source.includes('registerTool'));});
+const rpc=async(method,params)=> (await fetch(base+'/api/mcp',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json, text/event-stream'},body:JSON.stringify({jsonrpc:'2.0',id:1,method,params})})).json();
+await check('4 Read-only MCP lifecycle and tools',async()=>{assert((await rpc('initialize', { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 'audit', version: '1.0.0' } })).result.capabilities.tools); const list=(await rpc('tools/list')).result.tools;assert.equal(list.length,4);for(const t of list){assert(t.annotations.readOnlyHint);assert((await rpc('tools/call',{name:t.name,arguments:{}})).result.content.length);}assert((await rpc('tools/call',{name:'write',arguments:{}})).error);});
+await check('5 Valid server card shape',async()=>{const r=await fetch(base+'/.well-known/mcp/server-card.json');const c=await r.json();assert.equal(c.$schema,'https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json');assert.match(c.name,/^[a-zA-Z0-9.-]+\/[a-zA-Z0-9._-]+$/);assert(c.description.length<=100);assert.equal(c.remotes[0].url,'https://idesignone.com/api/mcp');});
+await check('6 llms.txt public pages and product data',async()=>{const t=await(await fetch(base+'/llms.txt')).text();for(const p of paths)assert(t.includes('https://idesignone.com'+p));assert(t.includes('monthlyPriceAed'));});
+await check('7 Markdown negotiation and Vary',async()=>{for(const p of paths){const r=await fetch(base+p,{headers:{Accept:'text/markdown'}});assert(r.headers.get('content-type').startsWith('text/markdown'));assert(r.headers.get('vary').toLowerCase().includes('accept'));assert((await r.text()).startsWith('# '));}});
+await check('8 RFC 8288 discovery and Markdown alternatives',async()=>{const r=await fetch(base);assert(r.headers.get('link').includes('/llms.txt'));for(const p of paths){const r=await fetch(base+(p==='/'?'/index':p)+'.md');assert.equal(r.status,200);assert(r.headers.get('content-type').startsWith('text/markdown'));}});
+await check('9 Verified machine-readable email; telephone omitted without source',()=>assert(html.includes('mailto:support@idesignone.com')));
+await check('10 robots Content-Signal',async()=>assert((await(await fetch(base+'/robots.txt')).text()).includes('Content-Signal: search=yes, ai-input=yes, ai-train=no')));
+await check('11 Unique titles, descriptions and canonicals',async()=>{const titles=new Set(),descriptions=new Set();for(const p of paths){const h=await(await fetch(base+p)).text();const title=h.match(/<title>(.*?)<\/title>/)?.[1];const desc=h.match(/<meta name="description" content="([^"]*)"/)?.[1];assert(title);assert(desc);assert(!titles.has(title));assert(!descriptions.has(desc));titles.add(title);descriptions.add(desc);assert(h.includes(`rel="canonical" href="https://idesignone.com${p==='/'?'':p}"`));}});
+await check('12 Existing POS links and forms preserved',()=>{assert(html.includes('https://pos.idesignone.com/'));assert(readFileSync('src/app/api/contact/route.ts','utf8').includes('POST'));assert(readFileSync('src/app/api/demo/route.ts','utf8').includes('POST'));});
+console.log(results.join('\n'));

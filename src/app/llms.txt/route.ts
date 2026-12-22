@@ -1,0 +1,3 @@
+import { pages, information } from "@/lib/agent-content";
+import { siteConfig } from "@/config/site";
+export function GET() { return new Response(`# ${siteConfig.name}\n\n> ${siteConfig.tagline} by ${siteConfig.parentBrand}\n\n## Public pages\n${Object.entries(pages).map(([path, [title, description]]) => `- [${title}](${siteConfig.domain}${path}): ${description}`).join("\n")}\n\n## Product information\n${JSON.stringify(information, null, 2)}\n`, { headers: { "Cache-Control": "public, max-age=300, must-revalidate", "X-Content-Type-Options": "nosniff", "Content-Type": "text/plain; charset=utf-8" } }); }
