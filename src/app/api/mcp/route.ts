@@ -1,6 +1,6 @@
 import { tools, toolResult } from "@/lib/agent-content";
-import { siteConfig } from "@/config/site";
-const protocolVersion = "2025-06-18";
+import { siteConfig, mcpServer } from "@/config/site";
+const { protocolVersion } = mcpServer;
 const headers = { "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" };
 const object = (value: unknown): value is Record<string, unknown> => !!value && typeof value === "object" && !Array.isArray(value);
 function forbidden(request: Request) {
@@ -23,7 +23,7 @@ export async function POST(request: Request) {
  switch (body.method) {
  case "initialize":
  if (!params || typeof params.protocolVersion !== "string" || !object(params.capabilities) || !object(params.clientInfo)) return error(body.id, -32602, "Invalid initialization parameters");
- result = { protocolVersion, capabilities: { tools: { listChanged: false } }, serverInfo: { name: "com.idesignone/public", version: "1.0.0" } }; break;
+ result = mcpServer; break;
  case "ping": result = {}; break;
  case "tools/list": result = { tools }; break;
  case "tools/call":

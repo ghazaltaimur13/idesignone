@@ -102,3 +102,10 @@ export const pricingComparisonFeatures: PricingComparisonFeature[] = [
   { key: "accounts_payable_aging", en: "Accounts Payable Aging", ar: "أعمار الذمم الدائنة", plans: { basic: false, business: true, pro: true } },
   { key: "supplier_ledger", en: "Supplier Ledger", ar: "كشف حساب المورد", plans: { basic: false, business: true, pro: true } },
 ];
+
+// Public MCP identity and capabilities shared by discovery and initialization.
+export const mcpServer = {
+  protocolVersion: "2025-06-18",
+  serverInfo: { name: "com.idesignone/public", version: "1.0.0" },
+  capabilities: { tools: { listChanged: false } },
+} as const;
